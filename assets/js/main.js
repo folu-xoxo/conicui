@@ -1,0 +1,95 @@
+/* ConicUI — landing page interactions */
+(() => {
+  'use strict';
+
+  /* ---------- Header scroll state + mobile menu ---------- */
+  const header = document.getElementById('siteHeader');
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  menuToggle.addEventListener('click', () => {
+    const open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    mainNav.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Open menu');
+  }));
+
+  /* ---------- Interactive product preview tabs ---------- */
+  const tabs = Array.from(document.querySelectorAll('.preview-tab'));
+  const panels = Array.from(document.querySelectorAll('.app-panel'));
+  const breadcrumbs = {
+    dashboard: 'Overview',
+    content: 'Content Studio',
+    pricelists: 'Price Lists',
+    sales: 'Sales'
+  };
+  const sidebarLabels = {
+    dashboard: 'Overview',
+    content: 'Content Studio',
+    pricelists: 'Price Lists',
+    sales: 'Sales'
+  };
+  const breadcrumb = document.getElementById('appBreadcrumb');
+  const navItems = Array.from(document.querySelectorAll('.app-nav-item'));
+
+  function selectPanel(key) {
+    tabs.forEach(tab => {
+      const active = tab.dataset.panel === key;
+      tab.classList.toggle('active', active);
+      tab.setAttribute('aria-selected', String(active));
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel.dataset.panel === key));
+    breadcrumb.textContent = breadcrumbs[key] || 'Overview';
+    navItems.forEach(item => item.classList.toggle('active', item.textContent === sidebarLabels[key]));
+  }
+
+  tabs.forEach(tab => tab.addEventListener('click', () => selectPanel(tab.dataset.panel)));
+
+  /* ---------- Content Studio demo button ---------- */
+  const generateBtn = document.getElementById('generateDemoBtn');
+  const calendar = document.getElementById('demoCalendar');
+  let generated = false;
+  generateBtn.addEventListener('click', () => {
+    generated = !generated;
+    generateBtn.textContent = generated ? 'Plan ready ✓' : 'Generate 7 day plan';
+    calendar.querySelectorAll('.cal-day').forEach((day, i) => {
+      day.style.opacity = '1';
+      if (generated) {
+        day.animate(
+          [{ opacity: .35, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }],
+          { duration: 260, delay: i * 60, easing: 'ease-out', fill: 'both' }
+        );
+      }
+    });
+  });
+
+  /* ---------- Pilot form (static site: honest confirmation) ---------- */
+  const pilotForm = document.getElementById('pilotForm');
+  const pilotEmail = document.getElementById('pilotEmail');
+  const formFeedback = document.getElementById('formFeedback');
+  pilotForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const email = pilotEmail.value.trim();
+    if (!email || !pilotEmail.checkValidity()) {
+      formFeedback.textContent = 'Please enter a valid email address.';
+      pilotEmail.focus();
+      return;
+    }
+    formFeedback.textContent = 'Thanks! This is a preview site. Connect a signup backend to collect pilot signups.';
+    pilotForm.reset();
+  });
+
+  /* ---------- Open the logged in app demo ---------- */
+  ['openDemoHeader', 'openDemoBottom', 'openDemoFooter'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => window.ConicUIDemo && window.ConicUIDemo.open());
+  });
+})();
