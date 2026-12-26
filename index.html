@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConicUI | Business, made simpler. The AI business starter kit</title>
+  <meta name="description" content="ConicUI is an AI powered business starter kit for small businesses. Organize products and customers, generate content calendars and captions, create professional price lists and track simple sales reports, all in one place." />
+  <meta property="og:title" content="ConicUI | Business, made simpler." />
+  <meta property="og:description" content="Your products, marketing and sales, working together." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg" />
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ConicUI home">
+        <img class="brand-icon" src="assets/images/logo-mark.svg" alt="" width="38" height="38" />
+        <span class="brand-word">Conic<span>UI</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#problem">The problem</a>
+        <a href="#solution">Our solution</a>
+        <a href="#ai">How AI works</a>
+        <a href="#product">Product</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost-dark" type="button" id="openDemoHeader" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          Try the demo
+        </button>
+        <a class="btn btn-primary" href="#get-started">Get started</a>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            The AI business starter kit · Built for small businesses
+          </div>
+          <h1>Run your business.<br />We'll help with the <span class="accent">busywork.</span></h1>
+          <p class="hero-sub">
+            Organize your products and customers, create marketing content, share beautiful price lists and keep an eye on sales, all from one simple workspace.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="#get-started">Get started <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline-light btn-lg" href="#how-it-works">See how it works</a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Start free</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> No credit card required</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> You approve every draft</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/images/hero-owner.jpg" alt="Woman with braids smiling and using her phone while managing a retail boutique" />
+          </div>
+          <div class="floating-card floating-calendar" aria-hidden="true">
+            <div class="fc-top"><span class="fc-dot"></span> Content Studio · This week</div>
+            <div class="fc-row"><span class="fc-day">MON</span><span>New arrivals spotlight</span><span class="fc-tag sage">Draft</span></div>
+            <div class="fc-row"><span class="fc-day">WED</span><span>How to style it</span><span class="fc-tag sage">Draft</span></div>
+            <div class="fc-row"><span class="fc-day">FRI</span><span>Weekend price list</span><span class="fc-tag peach">Ready</span></div>
+          </div>
+          <div class="floating-card floating-price" aria-hidden="true">
+            <div class="fp-label">Price list · synced to products</div>
+            <div class="fp-value">₦18,500 <span>Updated from source data</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0 70L1440 70L1440 22C1200 62 960 0 720 22C480 44 240 4 0 26Z" fill="#FFF9F2"/></svg>
+      </div>
+    </section>
+
+    <!-- ================= STATEMENT STRIP ================= -->
+    <section class="statement-strip">
+      <div class="container strip-inner">
+        <p class="strip-lead">ConicUI is an AI powered business workspace that turns your product and customer information into <strong>marketing plans, captions, price lists and clear sales summaries</strong>.</p>
+        <div class="strip-meta">
+          <span><strong>1</strong> workspace</span>
+          <span><strong>4</strong> core jobs</span>
+          <span><strong>0</strong> invented facts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROBLEM ================= -->
+    <section class="section problem" id="problem">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">01 · The problem</span>
+          <h2>Running a small business is hard.<br />The busywork makes it harder.</h2>
+          <p class="section-lead">
+            Many small business owners keep product details in chats or notebooks, track customers informally, create social posts one at a time, share inconsistent prices and struggle to interpret sales totals.
+          </p>
+        </div>
+
+        <div class="problem-layout">
+          <div class="problem-photo">
+            <img src="assets/images/problem-clutter.jpg" alt="Messy office workspace with paperwork and scattered notes" loading="lazy" />
+            <div class="photo-caption">Sound familiar? The information exists. It is just scattered everywhere.</div>
+          </div>
+          <div class="problem-cards">
+            <article class="problem-card">
+              <div class="icon-box coral-soft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h14M4 20h8"/></svg></div>
+              <div>
+                <h3>Products live in five places</h3>
+                <p>Prices and descriptions sit in chats, notebooks and phone photos, so every caption or price sheet has to be retyped.</p>
+              </div>
+            </article>
+            <article class="problem-card">
+              <div class="icon-box coral-soft"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 17h5"/></svg></div>
+              <div>
+                <h3>Marketing starts from a blank page</h3>
+                <p>Posts are written one at a time, without a plan, and consistency slips whenever business gets busy.</p>
+              </div>
+            </article>
+            <article class="problem-card">
+              <div class="icon-box coral-soft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></div>
+              <div>
+                <h3>Price lists go out of date</h3>
+                <p>When a price changes, old PDFs keep circulating, creating awkward conversations with customers.</p>
+              </div>
+            </article>
+            <article class="problem-card">
+              <div class="icon-box coral-soft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 2 5-6"/></svg></div>
+              <div>
+                <h3>Sales totals are a guess</h3>
+                <p>Without a simple record of transactions, spreadsheets and mental math make it hard to know what actually sold.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="compare-bar">
+          <div class="compare-before">
+            <span class="compare-label">Before ConicUI</span>
+            <p>Notebooks · Chat threads · Loose price PDFs · One off posts · Guesswork</p>
+          </div>
+          <div class="compare-arrow" aria-hidden="true">→</div>
+          <div class="compare-after">
+            <span class="compare-label">With ConicUI</span>
+            <p>One organized workspace · Reusable product facts · Drafts ready for review · Real numbers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUTION ================= -->
+    <section class="section solution" id="solution">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">02 · Our solution</span>
+          <h2>One workspace. Everything working together.</h2>
+          <p class="section-lead">
+            <strong>What is ConicUI?</strong> You enter your business profile, products and customer information once. ConicUI turns that information into a content calendar, platform ready captions, shareable price lists and simple sales reports.
+          </p>
+        </div>
+
+        <div class="steps-grid" id="how-it-works">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Add your business details</h3>
+            <p>Set your business profile, audience, tone, currency and products. Save each product once, with its real price and description.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Generate useful tools</h3>
+            <p>AI uses your saved facts to draft a content calendar, caption options and a formatted price list, never starting from scratch.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Review and share</h3>
+            <p>Edit any draft, check every price and export what you need. Nothing is published automatically without your approval.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>Record sales, know your numbers</h3>
+            <p>Log transactions or import a CSV. See gross sales, discounts, net sales and top products from your actual records.</p>
+          </article>
+        </div>
+
+        <!-- Interactive product preview -->
+        <div class="preview-shell" id="product-preview">
+          <div class="preview-tabs" role="tablist" aria-label="Product module preview">
+            <button class="preview-tab active" type="button" role="tab" id="tab-dashboard" aria-controls="panel-dashboard" aria-selected="true" data-panel="dashboard">Dashboard</button>
+            <button class="preview-tab" type="button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" data-panel="content">Content Studio</button>
+            <button class="preview-tab" type="button" role="tab" id="tab-pricelists" aria-controls="panel-pricelists" aria-selected="false" data-panel="pricelists">Price Lists</button>
+            <button class="preview-tab" type="button" role="tab" id="tab-sales" aria-controls="panel-sales" aria-selected="false" data-panel="sales">Sales</button>
+          </div>
+
+          <div class="app-window">
+            <aside class="app-sidebar" aria-hidden="true">
+              <div class="app-brand"><img src="assets/images/logo-mark.svg" alt="" width="26" height="26" /><span>ConicUI</span></div>
+              <nav>
+                <span class="app-nav-item active">Overview</span>
+                <span class="app-nav-item">Products</span>
+                <span class="app-nav-item">Customers</span>
+                <span class="app-nav-item">Content Studio</span>
+                <span class="app-nav-item">Price Lists</span>
+                <span class="app-nav-item">Sales</span>
+                <span class="app-nav-item">Settings</span>
+              </nav>
+              <div class="app-sidebar-foot">Starter workspace</div>
+            </aside>
+
+            <div class="app-main">
+              <div class="app-topbar">
+                <span class="app-breadcrumb" id="appBreadcrumb">Overview</span>
+                <span class="app-avatar">AO</span>
+              </div>
+
+              <!-- Dashboard panel -->
+              <div class="app-panel active" data-panel="dashboard" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard">
+                <div class="app-greeting"><h4>Good morning, Amara 👋</h4><p>What would you like to do next?</p></div>
+                <div class="quick-actions">
+                  <span class="quick-btn">+ Add product</span>
+                  <span class="quick-btn">✦ Generate calendar</span>
+                  <span class="quick-btn">▤ Create price list</span>
+                  <span class="quick-btn">+ Record sale</span>
+                </div>
+                <div class="kpi-row">
+                  <div class="kpi"><span>Net sales · this month</span><strong>₦412,500</strong><small>From 14 recorded sales</small></div>
+                  <div class="kpi"><span>Orders</span><strong>14</strong><small>Completed records</small></div>
+                  <div class="kpi"><span>Active products</span><strong>8</strong><small>Ready to use</small></div>
+                  <div class="kpi"><span>Content scheduled</span><strong>5</strong><small>Drafts awaiting review</small></div>
+                </div>
+                <div class="app-two-col">
+                  <div class="app-box"><h5>Upcoming content drafts</h5><div class="mini-row"><span>Mon · Instagram</span><em>New arrivals spotlight</em></div><div class="mini-row"><span>Wed · WhatsApp</span><em>Care tips + product note</em></div><div class="mini-row"><span>Fri · Facebook</span><em>Weekend price list</em></div></div>
+                  <div class="app-box"><h5>Top products <small>by net sales</small></h5><div class="bar-row"><span>Hydrating serum</span><div class="bar"><i style="width:86%"></i></div></div><div class="bar-row"><span>Linen tote</span><div class="bar"><i style="width:62%"></i></div></div><div class="bar-row"><span>Shea balm</span><div class="bar"><i style="width:41%"></i></div></div></div>
+                </div>
+                <p class="sample-note">Illustrative interface preview. Live accounts only show metrics from data you enter.</p>
+              </div>
+
+              <!-- Content Studio panel -->
+              <div class="app-panel" data-panel="content" role="tabpanel" id="panel-content" aria-labelledby="tab-content">
+                <div class="app-greeting"><h4>Content Studio</h4><p>AI drafts built from your business profile and active products.</p></div>
+                <div class="ai-banner"><span class="ai-spark">✦</span><div><strong>Grounded in your product data</strong><p>Uses your saved descriptions, prices, audience and goals. Missing details are flagged, never invented.</p></div><button class="mini-cta" type="button" id="generateDemoBtn">Generate 7 day plan</button></div>
+                <div class="calendar-grid" id="demoCalendar">
+                  <div class="cal-day"><span>MON</span><strong>New arrivals spotlight</strong><small>Instagram · Hydrating serum</small><em class="status draft">Draft</em></div>
+                  <div class="cal-day"><span>TUE</span><strong>Behind the scenes</strong><small>WhatsApp · Your story</small><em class="status draft">Draft</em></div>
+                  <div class="cal-day"><span>WED</span><strong>How to use it</strong><small>Instagram · Shea balm</small><em class="status draft">Draft</em></div>
+                  <div class="cal-day"><span>THU</span><strong>Customer question</strong><small>Facebook · General</small><em class="status draft">Draft</em></div>
+                  <div class="cal-day"><span>FRI</span><strong>Weekend price list</strong><small>WhatsApp · 8 active products</small><em class="status draft">Draft</em></div>
+                </div>
+                <div class="caption-card"><div><span class="caption-label">Sample caption · Draft for review</span><p>“Meet our Hydrating Serum, ₦18,500. Made for everyday routines. Message us to order or ask about our full price list.”</p></div><span class="caption-actions">Copy · Edit · Regenerate</span></div>
+              </div>
+
+              <!-- Price Lists panel -->
+              <div class="app-panel" data-panel="pricelists" role="tabpanel" id="panel-pricelists" aria-labelledby="tab-pricelists">
+                <div class="app-greeting"><h4>Price Lists</h4><p>Current prices pulled directly from your product records.</p></div>
+                <div class="price-preview">
+                  <div class="price-sheet-head"><span class="price-logo">A</span><div><strong>Amara's Studio</strong><small>Current price list · NGN</small></div><span class="badge-exact">Exact source prices</span></div>
+                  <div class="price-line"><span>Hydrating serum <small>50ml</small></span><strong>₦18,500</strong></div>
+                  <div class="price-line"><span>Shea balm <small>100g</small></span><strong>₦9,000</strong></div>
+                  <div class="price-line"><span>Linen tote <small>Natural</small></span><strong>₦14,000</strong></div>
+                  <div class="price-line"><span>Gift set <small>3 items</small></span><strong>₦38,000</strong></div>
+                  <div class="price-sheet-foot">Change a product price once → regenerate your list in one click. Export as PDF or image.</div>
+                </div>
+              </div>
+
+              <!-- Sales panel -->
+              <div class="app-panel" data-panel="sales" role="tabpanel" id="panel-sales" aria-labelledby="tab-sales">
+                <div class="app-greeting"><h4>Sales</h4><p>Deterministic calculations from transactions you record or import.</p></div>
+                <div class="kpi-row kpi-row-3">
+                  <div class="kpi"><span>Gross sales</span><strong>₦428,000</strong><small>Sum of qty × unit price</small></div>
+                  <div class="kpi"><span>Discounts</span><strong>₦15,500</strong><small>Recorded discounts</small></div>
+                  <div class="kpi"><span>Net sales</span><strong>₦412,500</strong><small>Gross minus discounts</small></div>
+                </div>
+                <div class="app-box"><h5>Sales trend <small>net sales · last 6 weeks</small></h5>
+                  <div class="chart">
+                    <div style="height:42%"><span>W1</span></div>
+                    <div style="height:58%"><span>W2</span></div>
+                    <div style="height:48%"><span>W3</span></div>
+                    <div style="height:74%"><span>W4</span></div>
+                    <div style="height:66%"><span>W5</span></div>
+                    <div style="height:92%"><span>W6</span></div>
+                  </div>
+                  <p class="sample-note">ConicUI never estimates or invents sales. Add transactions to see your real report.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW AI WORKS ================= -->
+    <section class="section ai-section" id="ai">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">03 · How we use AI</span>
+          <h2>AI that works from your business,<br />not from its imagination.</h2>
+          <p class="section-lead">
+            ConicUI's AI is a practical assistant, not a generic chatbot. It takes the facts you've already saved and turns them into drafts you can edit, approve and share.
+          </p>
+        </div>
+
+        <div class="ai-flow">
+          <div class="ai-card">
+            <div class="ai-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg></div>
+            <span class="ai-step">INPUT · CONTEXT YOU CONTROL</span>
+            <h3>Your real business facts</h3>
+            <ul>
+              <li>Business category, location, audience, tone and goals</li>
+              <li>Active products, descriptions, prices and variants</li>
+              <li>Chosen platforms, date range and posting frequency</li>
+              <li>Optional campaign notes you supply</li>
+            </ul>
+          </div>
+          <div class="ai-arrow" aria-hidden="true">→</div>
+          <div class="ai-card">
+            <div class="ai-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></div>
+            <span class="ai-step">OUTPUT · EDITABLE DRAFTS</span>
+            <h3>Useful tools, ready to review</h3>
+            <ul>
+              <li>Content calendar: date, platform, goal, format, hook and CTA</li>
+              <li>Platform aware caption options you can copy or edit</li>
+              <li>Price lists built from exact saved product prices</li>
+              <li>Clear sales summaries computed outside the AI</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guardrails">
+          <div class="guardrails-head">
+            <h3>Built in guardrails, because trust matters more than hype.</h3>
+            <p>Every AI output is labelled as a draft. The owner is always in control.</p>
+          </div>
+          <div class="guardrail-grid">
+            <div class="guardrail"><span class="check">✓</span><div><strong>No invented facts</strong><p>Never fabricates prices, product benefits, testimonials, reviews or availability.</p></div></div>
+            <div class="guardrail"><span class="check">✓</span><div><strong>Flags missing information</strong><p>If source data is absent or conflicting, ConicUI asks or marks it for review.</p></div></div>
+            <div class="guardrail"><span class="check">✓</span><div><strong>Deterministic sales math</strong><p>Totals are calculated in application code from recorded transactions, never by an LLM.</p></div></div>
+            <div class="guardrail"><span class="check">✓</span><div><strong>Human approval always</strong><p>Nothing is published automatically. Every calendar entry and caption stays editable.</p></div></div>
+            <div class="guardrail"><span class="check">✓</span><div><strong>Strict data isolation</strong><p>Each business's products, customers and sales are scoped to its own account.</p></div></div>
+            <div class="guardrail"><span class="check">✓</span><div><strong>Transparent calculations</strong><p>Metric definitions are shown alongside reports so numbers can be checked.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section features" id="product">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">04 · The product</span>
+          <h2>Four everyday jobs. One calm workspace.</h2>
+          <p class="section-lead">Simple enough for a first time digital business user, structured enough to grow with repeat use.</p>
+        </div>
+
+        <div class="feature-rows">
+          <article class="feature-row">
+            <div class="feature-media"><img src="assets/images/solution-workspace.jpg" alt="Female entrepreneur at her desk updating products for her online shop" loading="lazy" /></div>
+            <div class="feature-copy">
+              <span class="feature-tag">Source of truth</span>
+              <h3>Products &amp; Customers</h3>
+              <p>Save product names, descriptions, categories, variants, prices and images once. Reuse them in captions and price lists. Keep lightweight customer records with notes and tags, no bloated CRM.</p>
+              <ul class="tick-list"><li>Add, edit, search and archive records</li><li>CSV import with preview and validation</li><li>Currency aware pricing and clean empty states</li></ul>
+            </div>
+          </article>
+
+          <article class="feature-row reverse">
+            <div class="feature-media"><img src="assets/images/content-creator.jpg" alt="Small business owner photographing new clothing with a smartphone for her online shop" loading="lazy" /></div>
+            <div class="feature-copy">
+              <span class="feature-tag">AI Content Studio</span>
+              <h3>Show up consistently, without the blank page</h3>
+              <p>Generate a calendar around your products, audience and goals, then pick from caption options written for the platform you're using. Edit, save, copy or regenerate anything.</p>
+              <ul class="tick-list"><li>Date, platform, objective, format and CTA per post</li><li>Platform aware variations for Instagram, Facebook, TikTok &amp; WhatsApp</li><li>Every output marked as a draft until you approve it</li></ul>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-media"><img src="assets/images/pricing-products.jpg" alt="Flat lay of natural self care products arranged neatly for a catalog" loading="lazy" /></div>
+            <div class="feature-copy">
+              <span class="feature-tag">Customer ready</span>
+              <h3>Price lists that stay accurate</h3>
+              <p>Select active products, choose a layout, add your logo and contact details, preview and export a PDF or image ready file. When a price changes, regenerate from the updated source record.</p>
+              <ul class="tick-list"><li>Every displayed price matches the saved product</li><li>Custom title, currency, terms and contact info</li><li>Readable on mobile and desktop</li></ul>
+            </div>
+          </article>
+
+          <article class="feature-row reverse">
+            <div class="feature-media"><img src="assets/images/sales-owner.jpg" alt="Side view of an entrepreneur running her business" loading="lazy" /></div>
+            <div class="feature-copy">
+              <span class="feature-tag">Real numbers</span>
+              <h3>Sales reports you can actually read</h3>
+              <p>Record a sale manually or import a CSV, then see gross sales, discounts, net sales, order count, average order value, sales trends and top products, with clear metric definitions.</p>
+              <ul class="tick-list"><li>Filter by date range and product</li><li>Export reports to CSV or PDF</li><li>Honest empty states: no transactions, no invented numbers</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AUDIENCE / PERSONAS ================= -->
+    <section class="section audience">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">05 · Who it's for</span>
+          <h2>Built for the people doing the work.</h2>
+          <p class="section-lead">Designed first for owner operated businesses and small teams, from first time digital users to growing shops.</p>
+        </div>
+        <div class="persona-grid">
+          <article class="persona-card">
+            <span class="persona-icon">🛍️</span>
+            <h3>The Busy Seller</h3>
+            <p class="persona-goal"><strong>Goal:</strong> Stay visible online and answer customers quickly.</p>
+            <p class="persona-pain"><strong>Pain:</strong> No time to write posts or update price sheets.</p>
+            <p class="persona-win"><strong>Success:</strong> A week's content and a current price list, ready fast.</p>
+          </article>
+          <article class="persona-card">
+            <span class="persona-icon">📦</span>
+            <h3>The Growing Shop Owner</h3>
+            <p class="persona-goal"><strong>Goal:</strong> Understand products, customers and sales.</p>
+            <p class="persona-pain"><strong>Pain:</strong> Information scattered across notebooks and chats.</p>
+            <p class="persona-win"><strong>Success:</strong> Reliable records and a clear monthly sales summary.</p>
+          </article>
+          <article class="persona-card">
+            <span class="persona-icon">🌱</span>
+            <h3>The New Founder</h3>
+            <p class="persona-goal"><strong>Goal:</strong> Look organized and professional from day one.</p>
+            <p class="persona-pain"><strong>Pain:</strong> Unsure what to post, how to price or what to track.</p>
+            <p class="persona-win"><strong>Success:</strong> Guided setup and usable starter materials.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRUST / PRIVACY ================= -->
+    <section class="section trust">
+      <div class="container trust-inner">
+        <div class="trust-copy">
+          <span class="section-kicker">06 · Trust by design</span>
+          <h2>Your business data stays yours.</h2>
+          <p>ConicUI is a practical business partner, not a black box. We collect only the business and customer information needed to do the job, keep every account isolated, and give owners control to export or delete their records.</p>
+          <a class="link-arrow" href="#faq">Read the honest answers <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="trust-list">
+          <div><strong>Owner approval</strong><span>AI drafts are never published automatically.</span></div>
+          <div><strong>Accurate by source</strong><span>Prices and reports come from your records.</span></div>
+          <div><strong>Export &amp; deletion</strong><span>Take your data with you, or remove it.</span></div>
+          <div><strong>Mobile first</strong><span>Built for phones as well as desktops.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">07 · Packaging</span>
+          <h2>Start free. Grow when it pays off.</h2>
+          <p class="section-lead">A freemium SaaS hypothesis. Pricing and limits will be validated with real small business owners before launch.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span class="plan-name">Free / Starter</span>
+            <div class="plan-price">₦0 <small>/ month</small></div>
+            <p class="plan-desc">For getting organized and making your first useful outputs.</p>
+            <ul class="tick-list"><li>One business profile</li><li>Limited products &amp; customers</li><li>Small monthly AI generation allowance</li><li>Basic price list &amp; sales summary</li></ul>
+            <a class="btn btn-secondary full" href="#get-started">Start free</a>
+          </article>
+          <article class="price-card featured">
+            <span class="plan-badge">Most popular</span>
+            <span class="plan-name">Growth</span>
+            <div class="plan-price">Custom <small>/ pricing in test</small></div>
+            <p class="plan-desc">For sellers who post consistently and need richer reporting.</p>
+            <ul class="tick-list"><li>Higher product &amp; customer limits</li><li>Larger AI allowance &amp; multiple calendars</li><li>Branded price list exports</li><li>Richer reporting &amp; CSV imports</li></ul>
+            <a class="btn btn-primary full" href="#get-started">Join the pilot</a>
+          </article>
+          <article class="price-card">
+            <span class="plan-name">Team</span>
+            <div class="plan-price">Custom <small>/ quote</small></div>
+            <p class="plan-desc">For micro teams sharing one source of truth.</p>
+            <ul class="tick-list"><li>Multiple staff seats</li><li>Shared workspace &amp; permissions</li><li>Team activity log</li><li>Larger usage limits</li></ul>
+            <a class="btn btn-secondary full" href="#get-started">Talk to us</a>
+          </article>
+        </div>
+        <p class="pricing-footnote">Prices shown in NGN as an illustrative example; ConicUI supports configurable currency, timezone and date formats. No "unlimited AI" claims.</p>
+      </div>
+    </section>
+
+    <!-- ================= PITCH SNAPSHOT / ROADMAP ================= -->
+    <section class="section pitch-snapshot">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">08 · The pitch, in one minute</span>
+          <h2>Why ConicUI, and where we're going.</h2>
+          <p class="section-lead">A concise summary for partners, pilots and investors, also available as an interactive app demo.</p>
+        </div>
+        <div class="pitch-summary-grid">
+          <div class="summary-card"><span class="summary-label">The problem</span><h3>Small businesses run on scattered information</h3><p>Products, customers, marketing and sales live in separate places, costing time and creating inconsistent customer experiences.</p></div>
+          <div class="summary-card"><span class="summary-label">The solution</span><h3>One AI powered starter workspace</h3><p>Enter business facts once; get grounded content plans, captions, accurate price lists and clear sales reports.</p></div>
+          <div class="summary-card"><span class="summary-label">The edge</span><h3>Grounded, editable, honest AI</h3><p>AI turns saved data into drafts with clear guardrails. Deterministic math for sales. Owner approval for everything published.</p></div>
+        </div>
+
+        <div class="roadmap-box">
+          <div class="roadmap-head"><h3>Delivery roadmap</h3><button class="btn btn-primary" type="button" id="openDemoBottom">Open the app demo <span aria-hidden="true">→</span></button></div>
+          <ol class="roadmap-list">
+            <li><span>Phase 0</span><strong>Discovery</strong><p>Interview 10 to 15 owners; validate workflows, name and pricing.</p></li>
+            <li><span>Phase 1</span><strong>Foundation</strong><p>Auth, onboarding, business profile, products and customers.</p></li>
+            <li><span>Phase 2</span><strong>AI marketing</strong><p>Content calendar, captions, editing, saving and regeneration.</p></li>
+            <li><span>Phase 3</span><strong>Commercial tools</strong><p>Price list builder, manual sales entry and dashboard reports.</p></li>
+            <li><span>Phase 4</span><strong>Beta &amp; hardening</strong><p>CSV import and export, privacy controls, mobile QA and analytics.</p></li>
+            <li><span>Phase 5</span><strong>Growth</strong><p>Team access, integrations, scheduling and advanced analytics.</p></li>
+          </ol>
+          <p class="roadmap-note">Launch acceptance is measured by onboarding completion, time to first useful output, content save rate, price list export rate and sales record completeness, not vanity metrics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-kicker">09 · FAQ</span>
+          <h2>Honest answers.</h2>
+          <p>We'd rather be clear than overpromise. Here's exactly how ConicUI works.</p>
+        </div>
+        <div class="faq-list">
+          <details><summary>Does ConicUI publish my social posts automatically?</summary><p>No. AI generates drafts for you to review, edit, copy or export. Nothing is published automatically without a connected integration and your explicit confirmation.</p></details>
+          <details><summary>How does ConicUI know my sales?</summary><p>It doesn't guess. You record transactions manually or import a supported CSV. Reports are calculated deterministically from those records. No products or customers entered does not equal sales made.</p></details>
+          <details><summary>Can the AI make up prices, benefits or reviews?</summary><p>No. AI only uses your business profile and selected active product data. If information is missing or conflicting, ConicUI flags it for your review rather than inventing claims.</p></details>
+          <details><summary>What happens when a product price changes?</summary><p>Update the product once in Products &amp; Services, then regenerate your price list. Every displayed price comes from the saved source record.</p></details>
+          <details><summary>Is my customer data private?</summary><p>Every business's records are isolated to its own account. You can export your data and request deletion. ConicUI collects only useful business fields and avoids storing payment card details.</p></details>
+          <details><summary>Which currencies and regions are supported?</summary><p>Currency, timezone, date and number formats are configurable. ConicUI does not assume every business uses one currency. Privacy design for Nigerian businesses is reviewed against the Nigeria Data Protection Act and other applicable laws.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="final-cta" id="get-started">
+      <div class="container final-cta-inner">
+        <div>
+          <span class="final-kicker">Less busywork. More business.</span>
+          <h2>Ready to put your business in one place?</h2>
+          <p>Join our pilot of small business owners and help shape the AI business starter kit built for real everyday work.</p>
+          <div class="cta-form" id="pilotForm">
+            <label class="sr-only" for="pilotEmail">Your email address</label>
+            <input id="pilotEmail" type="email" placeholder="you@yourbusiness.com" required />
+            <button class="btn btn-primary btn-lg" type="submit">Get started</button>
+          </div>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="final-photo"><img src="assets/images/hero-owner.jpg" alt="Woman with braids using her phone in a retail boutique" loading="lazy" /></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><img class="brand-icon" src="assets/images/logo-mark.svg" alt="" width="34" height="34" /><span class="brand-word">Conic<span>UI</span></span></a>
+        <p>Business, made simpler. Your products, marketing and sales, working together.</p>
+        <p class="footer-note">ConicUI is a proposed working brand name; legal, domain and trademark clearance are pending. Product specifications are a blueprint to be validated with users.</p>
+      </div>
+      <div class="footer-links">
+        <div><h4>Product</h4><a href="#problem">The problem</a><a href="#solution">Our solution</a><a href="#ai">How AI works</a><a href="#product">Features</a></div>
+        <div><h4>Company</h4><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><button type="button" class="footer-btn" id="openDemoFooter">App demo</button><a href="#get-started">Join the pilot</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 ConicUI. The AI business starter kit.</span><span>Photography: Magnific (formerly Freepik) free stock photos · Made for small businesses, with honesty built in.</span></div>
+  </footer>
+
+  <!-- ================= LOGGED IN APP DEMO OVERLAY ================= -->
+  <div class="demo-overlay" id="demoOverlay" role="dialog" aria-modal="true" aria-label="ConicUI logged in app demo" hidden>
+    <div class="demo-topbar">
+      <div class="demo-top-left">
+        <img src="assets/images/logo-mark.svg" alt="" width="30" height="30" />
+        <span class="demo-wordmark">Conic<span>UI</span></span>
+        <span class="demo-badge">Demo workspace</span>
+      </div>
+      <div class="demo-top-right">
+        <span class="demo-signed">Signed in as Amara Okafor</span>
+        <span class="demo-avatar">AO</span>
+        <button type="button" class="demo-exit" id="demoClose">Exit demo ✕</button>
+      </div>
+    </div>
+    <div class="demo-body">
+      <aside class="demo-sidebar" aria-label="App navigation">
+        <div class="demo-shop"><span class="demo-shop-logo">A</span><div><strong>Amara's Studio</strong><small>Starter plan · NGN</small></div></div>
+        <nav class="demo-nav" id="demoNav">
+          <button type="button" class="demo-nav-btn active" data-view="overview"><span>▦</span> Overview</button>
+          <button type="button" class="demo-nav-btn" data-view="products"><span>◫</span> Products &amp; Customers</button>
+          <button type="button" class="demo-nav-btn" data-view="content"><span>✦</span> Content Studio</button>
+          <button type="button" class="demo-nav-btn" data-view="pricelists"><span>▤</span> Price Lists</button>
+          <button type="button" class="demo-nav-btn" data-view="sales"><span>↗</span> Sales</button>
+          <button type="button" class="demo-nav-btn" data-view="settings"><span>⚙</span> Settings</button>
+        </nav>
+        <div class="demo-side-note">Sample data only. Changes reset when you exit the demo.</div>
+      </aside>
+      <main class="demo-main" id="demoMain" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/app-demo.js"></script>
+</body>
+</html>
