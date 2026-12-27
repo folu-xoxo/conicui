@@ -71,11 +71,15 @@
     });
   });
 
-  /* ---------- Pilot form (static site: honest confirmation) ---------- */
+  /* ---------- Waiting list form (delivers signups to hello@conicui.com) ---------- */
   const pilotForm = document.getElementById('pilotForm');
   const pilotEmail = document.getElementById('pilotEmail');
   const formFeedback = document.getElementById('formFeedback');
-  pilotForm.addEventListener('submit', event => {
+  const submitBtn = pilotForm.querySelector('button[type="submit"]');
+  const submitLabel = submitBtn.textContent;
+  const honeyField = pilotForm.querySelector('[name="_honey"]');
+
+  pilotForm.addEventListener('submit', async event => {
     event.preventDefault();
     const email = pilotEmail.value.trim();
     if (!email || !pilotEmail.checkValidity()) {
@@ -83,8 +87,32 @@
       pilotEmail.focus();
       return;
     }
-    formFeedback.textContent = 'Thanks! This is a preview site. Connect a signup backend to collect pilot signups.';
-    pilotForm.reset();
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Joining...';
+    formFeedback.textContent = '';
+
+    try {
+      const response = await fetch(pilotForm.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          email,
+          _subject: 'New ConicUI waiting list signup',
+          _template: 'table',
+          _honey: honeyField ? honeyField.value : ''
+        })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || data.success === false) throw new Error(data.message || 'Submission failed');
+      formFeedback.textContent = "You're on the waiting list. We'll be in touch from hello@conicui.com.";
+      pilotForm.reset();
+    } catch (error) {
+      formFeedback.textContent = 'We could not save your email right now. Please write to hello@conicui.com directly.';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = submitLabel;
+    }
   });
 
   /* ---------- Open the logged in app demo ---------- */
