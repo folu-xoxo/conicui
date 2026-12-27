@@ -72,12 +72,13 @@
   });
 
   /* ---------- Waiting list form (delivers signups to hello@conicui.com) ---------- */
+  const WEB3FORMS_ACCESS_KEY = 'c39d1803-4523-4bf2-9178-e65d03146505';
   const pilotForm = document.getElementById('pilotForm');
   const pilotEmail = document.getElementById('pilotEmail');
   const formFeedback = document.getElementById('formFeedback');
   const submitBtn = pilotForm.querySelector('button[type="submit"]');
   const submitLabel = submitBtn.textContent;
-  const honeyField = pilotForm.querySelector('[name="_honey"]');
+  const honeyField = pilotForm.querySelector('[name="botcheck"]');
 
   pilotForm.addEventListener('submit', async event => {
     event.preventDefault();
@@ -100,10 +101,11 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
           email,
-          _subject: 'New ConicUI waiting list signup',
-          _template: 'table',
-          _honey: honeyField ? honeyField.value : ''
+          subject: 'New ConicUI waiting list signup',
+          from_name: 'ConicUI Waiting List',
+          botcheck: honeyField ? honeyField.value : ''
         }),
         signal: controller.signal
       });
