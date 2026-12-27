@@ -35,7 +35,7 @@ Press **Escape** or click **Exit demo** to return to the website. All sample dat
 - All product figures in the interface preview and app demo are explicitly labelled as illustrative. Live accounts only show metrics calculated from data entered by the owner.
 - AI guardrails follow the PRD: drafts only from saved business data, no invented prices, benefits, testimonials, reviews or availability, missing data flagged, nothing auto-published, and deterministic sales calculations from recorded transactions.
 - Pricing and limits are presented as a freemium hypothesis to validate with small business owners, not final commercial terms.
-- The waiting list form submits signups through FormSubmit to `hello@conicui.com`. The first submission sends a one time activation link to `hello@conicui.com` that must be confirmed before emails are delivered.
+- The waiting list form submits signups through Web3Forms to `hello@conicui.com` using the access key configured in `assets/js/main.js`. If delivery fails, visitors are given a direct email link to `hello@conicui.com`.
 
 ## Image credits
 
