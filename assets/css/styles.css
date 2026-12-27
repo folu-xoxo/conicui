@@ -423,6 +423,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .cta-form input { flex: 1; min-width: 220px; padding: 15px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.1); color: #fff; }
 .cta-form input::placeholder { color: rgba(255,255,255,.55); }
 .form-feedback { margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--peach); min-height: 20px; }
+.form-feedback a { color: #fff; text-decoration: underline; }
 .final-photo { border-radius: 18px; overflow: hidden; border: 5px solid rgba(255,255,255,.16); box-shadow: var(--shadow-lg); }
 .final-photo img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 
