@@ -92,6 +92,9 @@
     submitBtn.textContent = 'Joining...';
     formFeedback.textContent = '';
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 12000);
+
     try {
       const response = await fetch(pilotForm.action, {
         method: 'POST',
@@ -101,15 +104,24 @@
           _subject: 'New ConicUI waiting list signup',
           _template: 'table',
           _honey: honeyField ? honeyField.value : ''
-        })
+        }),
+        signal: controller.signal
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || data.success === false) throw new Error(data.message || 'Submission failed');
       formFeedback.textContent = "You're on the waiting list. We'll be in touch from hello@conicui.com.";
       pilotForm.reset();
     } catch (error) {
-      formFeedback.textContent = 'We could not save your email right now. Please write to hello@conicui.com directly.';
+      const mailto = 'mailto:hello@conicui.com?subject=' + encodeURIComponent('ConicUI waiting list') +
+        '&body=' + encodeURIComponent('Please add ' + email + ' to the ConicUI waiting list.');
+      formFeedback.textContent = 'We could not save your email right now. Please ';
+      const link = document.createElement('a');
+      link.href = mailto;
+      link.textContent = 'email hello@conicui.com';
+      formFeedback.appendChild(link);
+      formFeedback.appendChild(document.createTextNode(' directly.'));
     } finally {
+      clearTimeout(timeoutId);
       submitBtn.disabled = false;
       submitBtn.textContent = submitLabel;
     }
