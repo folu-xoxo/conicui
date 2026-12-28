@@ -71,7 +71,7 @@
     });
   });
 
-  /* ---------- Waiting list form (delivers signups to hello@conicui.com) ---------- */
+  /* ---------- Access list form (delivers signups to hello@conicui.com) ---------- */
   const WEB3FORMS_ACCESS_KEY = 'c39d1803-4523-4bf2-9178-e65d03146505';
   const pilotForm = document.getElementById('pilotForm');
   const pilotEmail = document.getElementById('pilotEmail');
@@ -103,19 +103,19 @@
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
           email,
-          subject: 'New ConicUI waiting list signup',
-          from_name: 'ConicUI Waiting List',
+          subject: 'New ConicUI access list signup',
+          from_name: 'ConicUI Access List',
           botcheck: honeyField ? honeyField.value : ''
         }),
         signal: controller.signal
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || data.success === false) throw new Error(data.message || 'Submission failed');
-      formFeedback.textContent = "You're on the waiting list. We'll be in touch from hello@conicui.com.";
+      formFeedback.textContent = "You're on the access list. We'll be in touch from hello@conicui.com.";
       pilotForm.reset();
     } catch (error) {
-      const mailto = 'mailto:hello@conicui.com?subject=' + encodeURIComponent('ConicUI waiting list') +
-        '&body=' + encodeURIComponent('Please add ' + email + ' to the ConicUI waiting list.');
+      const mailto = 'mailto:hello@conicui.com?subject=' + encodeURIComponent('ConicUI access list') +
+        '&body=' + encodeURIComponent('Please add ' + email + ' to the ConicUI access list.');
       formFeedback.textContent = 'We could not save your email right now. Please ';
       const link = document.createElement('a');
       link.href = mailto;
