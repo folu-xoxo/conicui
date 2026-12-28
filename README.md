@@ -12,7 +12,7 @@ Open `index.html` directly in a browser, or serve the folder locally (for exampl
 
 - `index.html` — The full landing page, 12 sections, an interactive product preview, and the logged in app demo shell.
 - `assets/css/styles.css` — Brand design system (Manrope + Inter, evergreen ink / forest green / coral / peach / sage / cream / gold palette, responsive layouts).
-- `assets/js/main.js` — Landing page interactions (preview tabs, Content Studio demo, waiting list form submission, mobile menu).
+- `assets/js/main.js` — Landing page interactions (preview tabs, Content Studio demo, access list form submission, mobile menu).
 - `assets/js/app-demo.js` — Interactive logged in ConicUI workspace demo.
 - `assets/images/` — Six local free stock photographs from Magnific (formerly Freepik) plus the `logo-mark.svg` brand mark.
 - `assets/fonts/` — Self-hosted variable WOFF2 fonts (`inter-latin.woff2`, `manrope-latin.woff2`).
@@ -35,7 +35,7 @@ Press **Escape** or click **Exit demo** to return to the website. All sample dat
 - All product figures in the interface preview and app demo are explicitly labelled as illustrative. Live accounts only show metrics calculated from data entered by the owner.
 - AI guardrails follow the PRD: drafts only from saved business data, no invented prices, benefits, testimonials, reviews or availability, missing data flagged, nothing auto-published, and deterministic sales calculations from recorded transactions.
 - Pricing and limits are presented as a freemium hypothesis to validate with small business owners, not final commercial terms.
-- The waiting list form submits signups through Web3Forms to `hello@conicui.com` using the access key configured in `assets/js/main.js`. If delivery fails, visitors are given a direct email link to `hello@conicui.com`.
+- The access list form submits signups through Web3Forms to `hello@conicui.com` using the access key configured in `assets/js/main.js`. If delivery fails, visitors are given a direct email link to `hello@conicui.com`.
 
 ## Image credits
 
